@@ -1,0 +1,238 @@
+
+/*katawan ng pangunahing content*/
+body {
+    margin: 0; /*tanggal default margin*/
+    padding: 0; /*tanggal default padding*/
+    font-family: "Google Sans Code", monospace; 
+
+    background: /*background webpage*/
+        linear-gradient( /*galaw at kulay ng animation*/
+            -90deg, /*direksyon ng gradient*/
+            #8651a5, /*unang kulay*/
+            #745978, /*pangalawang kulay*/
+            #9e4fb8, /*pangatlong kulay*/
+            #ee97ff /*pang apat ang kulay*/
+        ),
+        url("bg.jpg");  /*background ng page*/
+
+    background-size: 400% 400%, cover; /*sukat ng backrgoun*/
+    background-position: 0% 50%, center; /*posisyon ng background*/
+
+    animation: gradientMove 12s ease infinite; /*galaw ng kulay na gradient sa bg*/
+    overflow-x: hidden; /*para walang horizontal scrolling*/
+}
+
+@keyframes gradientMove { /*paggalaw ng background*/
+    0%   { background-position: 50% 0%; }
+    25%  { background-position: 100% 50%; }
+    50%  { background-position: 50% 100%; }
+    75%  { background-position: 0% 50%; }
+    100% { background-position: 50% 0%; }
+}
+/*style ng h2*/
+.navbar h2{
+    margin-top: 0%; /*tanggal ang margin sa taas*/
+}
+/*navigation bar*/
+.navbar ul{
+    list-style-type: none; /*tanggal ang bullet*/ 
+    margin-top: 0px; /*sukat ng margin sa taas*/
+    padding: 30px;/*sukat ng espasyo sa loob */
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+/*hover effect ng navigation links*/
+nav ul li a:hover{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    transition: color 0.5s, background-color 0.5s; 
+    font-weight: 600;
+}
+
+/*static na style ng navigation links*/
+nav ul a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+/*style ng litrato*/
+img
+{
+    float: right;
+    width: 500px;
+    height: auto;
+}
+
+/*design ng litrato sa profile*/
+.trix-png{
+    display: block;
+    margin: 0 auto;
+    margin-top: 0;
+    margin-right: 8%;
+    position: relative;
+    z-index: 10;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    object-fit: cover;
+    border-radius: 50%;
+    background-color: rgb(101, 59, 113);
+}
+/*h1 style sa home*/
+#home h1{
+    color: rgb(252, 241, 255);
+    font-size: 40px;
+    
+}
+/*paragraph style sa home*/
+#home p{
+    font-size: 18px;
+    color: white;
+}
+/*h2 design sa home*/
+#home h2{
+    color: #dd88ff;
+}
+/*pinakasukat ng home page*/
+#home {
+    margin-top: 8%;
+    margin-left: 8%;
+    margin-right: 8%;
+}
+
+/*para mapaikot yung images sa background*/
+.sticker1-png {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    width: 800px;
+    height:800px;
+    z-index: 0;                   
+    animation: spin 10s linear infinite; 
+    pointer-events: none;          
+}
+
+.sticker2-png {
+    position: fixed; /*posisyon ng litrato*/
+    bottom: 20px;    
+    left: 20px;
+    width: 200px;
+    height: 200px;
+    z-index: 0;
+    animation: spin 15s linear infinite; 
+    pointer-events: none;
+}
+
+/*keyframes sa pag ikot*/
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/*webpage ng about me page*/
+#AboutMe {
+    margin-top: 3%; /*space sa taas*/
+    margin-left: 5%;/*space sa baba*/
+}
+
+/*h2 style sa about me page*/
+#AboutMe h2{
+   color: #ffffff;/*kulay ng font*/
+   font-size: 50px;/*sukat ng font*/
+   text-align: center;/*alignment sa gitna*/
+}
+
+/* Container for all three sections */
+.all {
+    display: flex;           /* display pa higa */
+    gap: 30px;               /* espasyo ng mga section*/
+    flex-wrap: wrap;         /* wrap pag maliit ang screenl */
+    justify-content: center; /* center ang content */
+}
+
+/*headings 3 style*/
+#AboutMe h3{
+    color: rgb(255, 198, 255); /*kulay ng font*/
+    text-align: center; /*align,ment ng text sagitna*/
+}
+
+/* lalagyan ng mga listahan */
+.softskills-container, /*lagyan ng soft skills*/
+.hardskills-container, /*lagayan ng hard skilss*/
+.interest-container { /*lagayan ng interest list*/
+    display: flex; /*display na magkakatabi pahiga*/
+    flex-direction: column;  /* stack h3 and ul vertically inside */
+    gap: 40px; /*espasyo ng mga element*/
+    padding: 15px; /*espasyo ng element sa isang container*/
+    background-color: rgba(255, 255, 255, 0.1); /* subtle background */
+    border-radius: 15px; /*sukat ng gilid*/
+    min-width: 300px;         /* ensures consistent size */
+        transition: all 0.3s ease; /*bilis ng transition*/
+}
+
+/* style ng kada skill na listahan */
+.softskills-container ul, 
+.hardskills-container ul,
+.interest-container ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+/*disenyo ng mismong listahan*/
+.softskills-container li,
+.hardskills-container li,
+.interest-container li {
+    padding: 5px 15px;
+    background-color: rgba(52, 0, 67, 0.2);
+    border-radius: 15px;
+    margin-bottom: 8px;
+    text-align: center;
+    font-weight: 500;
+    color: rgb(255, 255, 255);
+}
+
+/*disenyo kapag itinutok ang cursor*/
+.softskills-container:hover,
+.hardskills-container:hover,
+.interest-container:hover {
+    box-shadow: 0 10px 25px rgba(95, 0, 124, 0.4); /* purple shadow */
+    transform: translateY(-5px); /* para mas makita ang box */
+}
+
+/*Pahina ng Gallery*/
+
+/*Me GAllery*/
+.gallery {
+    display: grid; /*display na parang isang nasa grid*/
+    grid-template-columns: repeat(4, minmax(200px, 1fr));
+    gap: 5px; /* espasyo ng mga imahe */
+    margin-top: 20px;
+}
+/*style ng mga images*/
+.gallery img {
+    justify-content: center;
+    width: 80%;          /* fill ng grid cell ng web page */
+    aspect-ratio: 1 / 1 ; /*sukat ng photo 1 by 1*/
+    object-fit: cover;    /* crop ang mga litrato*/
+    border-radius: 10px;  /* hidni tusok ang corner*/
+    transition: transform 0.3s;
+    border: 6px solid #fdfbff; /*kulay ng border*/
+    margin: 5%;
+    margin-right: 5%;
+}
+/*style pag itinutok ang cursor sa litrato*/
+.gallery img:hover {
+    transform: scale(1.05); /* zoom effect on hover */
+}
+
+/*style ng mga text*/
+.me,
+.design,
+.heal{
+    margin-top: 2%;
+    font-size: 50px;
+    color: white;
+    text-align: center;
+}
+
+
